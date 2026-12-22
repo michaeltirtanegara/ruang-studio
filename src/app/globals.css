@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; }
+@theme inline {
+  --color-bone: #ffffff;
+  --color-ink: #111111;
+  --color-mist: #dedede;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+section[id] { scroll-margin-top: 5rem; }
+body { margin: 0; background: #ffffff; color: #111111; font-family: Arial, Helvetica, sans-serif; }
+a { text-decoration: none; }
+:where(a, button):focus-visible { outline: 2px solid #191b18; outline-offset: 3px; }
+.nav-link { transition: color .2s ease; }
+.nav-link:hover { color: #555555; }
+.section-pad { padding: 5.5rem 1.25rem; }
+.section-intro { display: grid; gap: 1.5rem; align-items: end; }
+.eyebrow { font-size: .65rem; font-weight: 600; letter-spacing: .15em; }
+.section-title { font-size: clamp(3rem, 6vw, 5.75rem); font-weight: 500; line-height: .95; letter-spacing: -.075em; }
+.section-copy { max-width: 22rem; font-size: .95rem; line-height: 1.65; color: rgb(25 27 24 / .6); }
+.project-scroller { display: flex; gap: 1rem; overflow-x: auto; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory; padding: 0 .1rem 1rem; scrollbar-color: #777 #e5e5e5; scrollbar-width: thin; }
+.project-scroller:focus-visible { outline-offset: 5px; }
+.project-card { flex: 0 0 86%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+.project-art { isolation: isolate; }
+.project-circle { background: radial-gradient(circle at 50% 56%, #fff 0 24%, #999 24.5% 25%, transparent 25.5%), radial-gradient(circle at 50% 56%, #d3d3d3 0 42%, #f1f1f1 42.5%); }
+.project-arch { background: radial-gradient(ellipse at 50% 100%, #fff 0 29%, #777 29.5% 30%, transparent 30.5%), linear-gradient(140deg, #dedede, #f8f8f8); }
+.project-grid { background-color: #ededed; background-image: linear-gradient(#bcbcbc 1px, transparent 1px), linear-gradient(90deg, #bcbcbc 1px, transparent 1px); background-size: 28px 28px; }
+.project-stripes { background: repeating-linear-gradient(135deg, #f6f6f6 0 13px, #d5d5d5 13px 25px, #777 25px 27px); }
+.project-window { background: linear-gradient(90deg, transparent 32%, #fff 32% 68%, transparent 68%), linear-gradient(0deg, #777 0 4%, transparent 4% 94%, #aaa 94%), #e2e2e2; }
+.project-orbit { background: radial-gradient(ellipse at center, transparent 0 17%, #777 17.5% 18%, transparent 18.5% 32%, #aaa 32.5% 33%, transparent 33.5%), #f1f1f1; }
+.project-wave { background: repeating-radial-gradient(ellipse at 50% 110%, #eee 0 13px, #aaa 14px 15px, #f8f8f8 16px 29px); }
+.project-blocks { background: linear-gradient(90deg, #f7f7f7 0 30%, transparent 30% 70%, #aaa 70%), linear-gradient(0deg, #777 0 28%, transparent 28% 72%, #d0d0d0 72%), #e7e7e7; }
+.project-soft { background: radial-gradient(ellipse at 50% 55%, #fff 0 22%, #e5e5e5 23% 42%, transparent 43%), linear-gradient(135deg, #ddd, #f7f7f7); }
+.project-diagonal { background: linear-gradient(145deg, transparent 0 36%, #fff 36% 54%, #777 54% 57%, transparent 57%), #dedede; }
+.project-sound { background: repeating-radial-gradient(ellipse at 50% 50%, transparent 0 13px, #777 14px 15px, transparent 16px 25px), #f0f0f0; }
+.project-leaf { background: radial-gradient(ellipse 18% 42% at 38% 50%, #fff 0 96%, transparent), radial-gradient(ellipse 18% 42% at 62% 50%, #999 0 96%, transparent), #e5e5e5; }
+.project-columns { background: repeating-linear-gradient(90deg, #f7f7f7 0 17%, #bdbdbd 17% 18%, #ddd 18% 36%); }
+.project-motion { background: linear-gradient(155deg, transparent 0 38%, #fff 38% 55%, #777 55% 57%, transparent 57%), linear-gradient(25deg, #d5d5d5, #f8f8f8); }
+.project-rings { background: radial-gradient(circle, transparent 0 14%, #888 14.5% 15%, transparent 15.5% 26%, #aaa 26.5% 27%, transparent 27.5% 39%, #ccc 39.5% 40%, transparent 40.5%), #eee; }
+.project-pages { background: linear-gradient(90deg, transparent 0 23%, #fff 23% 70%, #777 70% 72%, transparent 72%), linear-gradient(0deg, #d5d5d5 0 14%, transparent 14% 86%, #aaa 86%), #ededed; }
+.project-parcel { background: linear-gradient(35deg, transparent 0 43%, #777 43% 44%, transparent 44%), linear-gradient(145deg, transparent 0 43%, #aaa 43% 44%, transparent 44%), #efefef; }
+.project-counter { background: linear-gradient(0deg, #888 0 22%, transparent 22%), linear-gradient(90deg, transparent 0 18%, #fff 18% 82%, transparent 82%), #e1e1e1; }
+.project-modular { background: linear-gradient(90deg, #fff 0 32%, transparent 32% 36%, #aaa 36% 64%, transparent 64% 68%, #eee 68%), linear-gradient(0deg, #777 0 31%, transparent 31% 35%, #d1d1d1 35% 67%, transparent 67% 71%, #fff 71%); }
+.project-dots { background: radial-gradient(circle, #777 1.5px, transparent 2px) 0 0 / 22px 22px, #f4f4f4; }
+@media (min-width: 640px) { .section-pad { padding: 7rem 2rem; }.section-intro { grid-template-columns: 1fr 1.15fr; }.section-copy { grid-column: 2; }.project-card { flex-basis: calc(50% - .5rem); } }
+@media (min-width: 1024px) { .section-pad { padding: 8rem 3rem; } }
+@media (min-width: 1024px) { .project-card { flex-basis: calc(33.333% - .667rem); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
