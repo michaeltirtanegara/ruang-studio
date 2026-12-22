@@ -33,7 +33,7 @@ npm run start
 - **Nama/logo di navbar:** `src/components/navbar.tsx`.
 - **Warna dan tampilan:** token warna serta CSS di `src/app/globals.css`.
 - **Judul tab, deskripsi SEO, dan bahasa dokumen:** `src/app/layout.tsx`.
-- **Alamat kontak:** bagian Kontak di `src/components/sections.tsx`. `hello@example.com` adalah alamat contoh; ganti sebelum publish.
+- **Alamat kontak:** bagian Kontak di `src/components/sections.tsx` dan tombol mengambang di `src/components/contact-fab.tsx`. Email `hello@example.com` dan nomor WhatsApp `6200000000000` adalah data dummy; ganti keduanya sebelum publish.
 - **Favicon:** `src/app/icon.svg`.
 
 ## Batasan demo
